@@ -1,0 +1,16 @@
+{
+  "name": "phonebook-cicd",
+  "version": "1.0.0",
+  "main": "app.js",
+  "scripts": {
+    "start": "cd frontend && npm run dev",
+    "build:ui": "cd frontend && npm install && npm run build",
+    "build": "npm run build:ui",
+    "start-prod": "node app.js",
+    "test": "echo \"No tests yet\"",
+    "eslint": "echo \"No lint configured\""
+  },
+  "dependencies": {
+    "express": "^5.0.0"
+  }
+}
